@@ -1,0 +1,1 @@
+## A megelőző védelmi helyzet

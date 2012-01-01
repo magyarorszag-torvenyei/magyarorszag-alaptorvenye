@@ -1,0 +1,1 @@
+## SZABADSÁG ÉS FELELŐSSÉG
