@@ -136,4 +136,5 @@
 - [2.](egyéb/2.-pont.md)
 - [3.](egyéb/3.-pont.md)
 - [4.](egyéb/4.-pont.md)
+- [5.](egyéb/5.-pont.md)
 - [\*](egyéb/záradék.md)
