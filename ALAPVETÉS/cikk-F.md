@@ -2,4 +2,4 @@
 
 (1) Magyarország fővárosa Budapest.
 
-(2) Magyarország területe megyékre, városokra és községekre tagozódik. A városokban kerületek alakíthatók.
+(2) Magyarország területe fővárosra, megyékre, városokra és községekre tagozódik. A fővárosban és a városokban kerületek alakíthatók.
