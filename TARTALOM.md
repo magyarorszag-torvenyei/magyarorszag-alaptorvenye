@@ -126,6 +126,8 @@
 - [50. cikk](cikk-050.md)
 - [A megelőző védelmi helyzet](egyéb/A-megelőző-védelmi-helyzet.md)
 - [51. cikk](cikk-051.md)
+- [Terrorveszélyhelyzet](egyéb/Terrorveszélyhelyzet.md)
+- [51/A. cikk](cikk-051A.md)
 - [A váratlan támadás](egyéb/A-váratlan-támadás.md)
 - [52. cikk](cikk-052.md)
 - [A veszélyhelyzet](egyéb/A-veszélyhelyzet.md)
