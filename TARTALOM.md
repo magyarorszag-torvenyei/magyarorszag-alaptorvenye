@@ -161,4 +161,6 @@
 - [24.](egyéb/24.-pont.md)
 - [25.](egyéb/25.-pont.md)
 - [26.](egyéb/26.-pont.md)
+- [27.](egyéb/27.-pont.md)
+- [28.](egyéb/28.-pont.md)
 - [\*](egyéb/záradék.md)
