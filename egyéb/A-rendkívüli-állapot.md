@@ -1,1 +1,0 @@
-## A rendkívüli állapot
