@@ -166,4 +166,5 @@
 - [30.](egyéb/30.-pont.md)
 - [31.](egyéb/31.-pont.md)
 - [32.](egyéb/32.-pont.md)
+- [33.](egyéb/33.-pont.md)
 - [\*](egyéb/záradék.md)
